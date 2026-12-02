@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdant Acres — a gardening game</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">🌱 <b>Verdant Acres</b> <span class="sub">a gardening game</span></div>
+    <div class="calendar" id="calendar" title="Season calendar"></div>
+    <div class="stats">
+      <span class="stat" id="stat-coins" title="Coins">🪙 60</span>
+      <span class="stat" id="stat-day" title="Day and season">Day 1 · Spring</span>
+      <span class="stat" id="stat-weather" title="Weather today">☀️ Sunny</span>
+      <span class="stat" id="stat-score" title="Garden score">⭐ 0</span>
+    </div>
+  </header>
+
+  <div id="middle">
+    <aside id="seeds" class="panel">
+      <h2>🌾 Seed Pouch</h2>
+      <div class="hint">Click a seed, then click a plot to plant it. Water it, or it withers overnight.</div>
+      <div id="seed-list"></div>
+      <div class="goal" id="goal">🎯 Goal: earn 500 coins</div>
+    </aside>
+
+    <main id="stage">
+      <canvas id="game" width="760" height="560"></canvas>
+      <div id="toast"></div>
+      <div id="start-screen">
+        <h1>🌱 Verdant Acres</h1>
+        <p class="tag">Plant it. Water it. Watch it grow. Sell the harvest.</p>
+        <p class="how">Pick a seed from the pouch, click a bed to plant, water it with the can,
+          and harvest when it is ripe. Crops grow overnight — but only if their soil is wet.
+          Each season rewards different crops.</p>
+        <button id="start-btn">▶ Start gardening</button>
+        <p class="keys">Keys: 1–6 seeds · Q water · E harvest · R shovel · Space end day · M mute</p>
+      </div>
+      <div id="day-banner"></div>
+    </main>
+
+    <aside id="harvest" class="panel">
+      <h2>🧺 Harvest Basket</h2>
+      <div class="hint">Ripe crops land here. Sell them for coins.</div>
+      <div id="basket-list"></div>
+      <button id="sell-btn">💰 Sell all harvest</button>
+      <div id="garden-stats"></div>
+    </aside>
+  </div>
+
+  <footer id="toolbar">
+    <div class="tools" id="tools"></div>
+    <div class="toolbar-right">
+      <button id="mute-btn" title="Mute (M)">🔊 Sound on</button>
+      <button id="new-btn" title="Start a new garden">↺ New garden</button>
+      <button id="end-day-btn" title="End the day (Space)">🌙 End day</button>
+    </div>
+  </footer>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
